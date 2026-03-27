@@ -1,0 +1,113 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Arial;
+}
+
+body {
+  background: black;
+  color: white;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 50px;
+}
+
+.logo {
+  color: red;
+}
+
+nav a {
+  color: white;
+  margin: 10px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: red;
+}
+
+/* HOME */
+.home {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  height: 90vh;
+}
+
+.home-text h1 span {
+  color: red;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  border: 1px solid red;
+  color: red;
+  margin-top: 10px;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background: red;
+  color: black;
+}
+
+/* IMAGE */
+.home-img img {
+  width: 500px;
+  border-radius: 100%;
+  border: 5px solid red;
+}
+
+/* SECTIONS */
+section {
+  padding: 60px;
+  text-align: center;
+}
+
+/* SKILLS */
+.skills-box {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.skills-box div {
+  border: 1px solid red;
+  padding: 15px;
+}
+
+/* PROJECTS */
+.projects-box {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  border: 1px solid red;
+  padding: 20px;
+}
+
+/* CONTACT */
+form {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  margin: auto;
+}
+
+input, textarea {
+  margin: 10px;
+  padding: 10px;
+}
+
+button {
+  background: red;
+  color: black;
+  padding: 10px;
+  border: none;
+}
